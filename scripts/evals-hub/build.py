@@ -9,6 +9,8 @@ from string import Template
 from urllib.parse import quote, urlsplit
 from urllib.request import urlopen
 
+import utils.transport
+import utils.session
 ORIGIN = "https://d1p6rlowie26tp.cloudfront.net"
 SYSTEMS = {
     "runner": ("runner-protocol-evals", "paperclip.runner-protocol-eval.history/v1"),
